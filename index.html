@@ -1,237 +1,214 @@
-<!DOCTYPE html>
+
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sportverse</title>
-  <meta name="description" content="Premium indoor sports under one roof. Pickleball, box cricket, and 5-a-side football." />
-  <meta property="og:title" content="Sportverse • One Verse, Endless Play" />
-  <meta property="og:description" content="Premium indoor sports under one roof. Book courts, join socials, and play leagues." />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://sportverse.example" />
-  <meta property="og:image" content="/assets/og-cover.jpg" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <link rel="icon" href="/assets/favicon.ico" />
-  <link rel="manifest" href="/manifest.webmanifest" />
-  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SPORTSVERSE • One Verse, Infinite Action</title>
+  <link rel='icon' href='assets/favicon.ico'>
+  <meta name="description" content="Premium indoor pickleball, Dink & Drive training, 5-a-side football turf, and box cricket in Bangalore. Book courts and join programs.">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
 </head>
-<body class="min-h-screen bg-gradient-to-b from-white to-gray-50 text-gray-900">
-
-  <!-- Navbar -->
-  <header class="sticky top-0 z-50 backdrop-blur bg-white/70 border-b">
-    <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
-      <div class="flex items-center gap-3">
-        <div class="h-9 w-9 rounded-2xl bg-gray-900 text-white grid place-items-center font-bold">SV</div>
-        <span class="font-semibold tracking-tight">Sportverse</span>
-        <span class="ml-2 text-xs bg-gray-200 text-gray-700 px-2 py-1 rounded">Indoor Sports Club</span>
+<body>
+  <nav>
+    <div class="container nav-inner">
+      <div class="logo">
+        <img src="assets/SPORTSVERSE.png" alt="SPORTSVERSE logo">
+        <span>SPORTSVERSE</span>
       </div>
-      <nav class="hidden md:flex items-center gap-6 text-sm">
-        <a href="#facilities" class="hover:text-gray-600">Facilities</a>
-        <a href="#pricing" class="hover:text-gray-600">Pricing</a>
-        <a href="#schedule" class="hover:text-gray-600">Schedule</a>
-        <a href="#contact" class="hover:text-gray-600">Contact</a>
-      </nav>
-      <div class="flex items-center gap-2">
-        <a class="hidden md:inline-flex px-3 py-2 text-sm rounded hover:bg-gray-100" href="/login.html">Login</a>
-        <a class="px-4 py-2 bg-gray-900 text-white rounded-2xl" href="https://booking.example" target="_blank" rel="noopener">Book Court</a>
+      <div class="menu">
+        <a href="#facilities">Facilities</a>
+        <a href="#programs">Programs</a>
+        <a href="#gallery-wrap">Gallery</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+        <a class="btn" href="#booking">Book now</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero" id="home" style="position:relative;overflow:hidden">
+    <video autoplay muted loop playsinline style='position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;z-index:-1'>
+      <source src='assets/hero.mp4' type='video/mp4'>
+    </video>
+    <div class="container">
+      <h1>One Verse, Infinite Action</h1>
+      <p>Premium indoor sports in Bangalore with three pickleball courts, a Dink and Drive training area, 5-a-side football turf, and box cricket. Reserve sessions and join coaching groups.</p>
+      <div class="cta">
+        <a href="#booking" class="btn">Book a slot</a>
+        <a href="https://wa.me/919900296957" target="_blank" class="btn outline">WhatsApp us</a>
+      </div>
+      <div class="badges">
+        <span class="badge">Weather-proof indoor courts</span>
+        <span class="badge">Free parking</span>
+        <span class="badge">Pro shop</span>
       </div>
     </div>
   </header>
 
-  <!-- Hero -->
-  <section class="relative overflow-hidden">
-    <div class="absolute inset-0 -z-10">
-      <div class="h-full w-full bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1602080858428-57174f9431a1?q=80&w=1600&auto=format&fit=crop');"></div>
-      <div class="absolute inset-0 bg-white/80"></div>
-    </div>
-    <div class="max-w-7xl mx-auto px-4 py-20 grid md:grid-cols-2 gap-10 items-center">
-      <div>
-        <span class="inline-block mb-4 bg-gray-200 text-gray-700 px-3 py-1 rounded">Now Open</span>
-        <h1 class="text-4xl md:text-6xl font-extrabold leading-tight tracking-tight">
-          One Verse, Endless Play
-        </h1>
-        <p class="mt-4 text-lg text-gray-700 max-w-xl">
-          Premium indoor sports under one roof. Pickleball courts, box cricket arena, and 5‑a‑side football turf. Book by the hour. Join leagues and socials.
-        </p>
-        <div class="mt-6 flex flex-wrap gap-3">
-          <a class="px-6 py-3 bg-gray-900 text-white rounded-2xl" href="https://booking.example" target="_blank" rel="noopener">Book a Court</a>
-          <a class="px-6 py-3 bg-gray-200 text-gray-700 rounded-2xl" href="#schedule">View Schedule</a>
-        </div>
-        <div class="mt-6 text-gray-600">⭐ Rated 4.9 by local players</div>
+  <section class="section alt" id="facilities">
+    <div class="container">
+      <div class="heading">
+        <h2>Facilities</h2>
+        <p class="lead">Four zones. One venue. Designed for performance and community.</p>
       </div>
-      <div class="bg-white rounded-2xl shadow-xl p-6">
-        <h3 class="font-bold text-lg">Today at Sportverse</h3>
-        <p class="text-sm text-gray-600">Your quick view of sessions</p>
-        <div class="mt-4 space-y-4">
-          <div class="flex items-center justify-between p-3 border rounded-xl">
-            <div>
-              <div class="font-medium">Pickleball Social</div>
-              <div class="text-sm text-gray-600">5:00 pm – 7:00 pm</div>
-            </div>
-            <span class="text-xs border px-2 py-1 rounded">8 spots left</span>
+
+      <div class="cards">
+        <article class="card">
+          <img src="assets/gallery/pickleball.jpg" alt="Indoor Pickleball">
+          <div class="content">
+            <h3>3 Premium Indoor Pickleball Courts</h3>
+            <p>Cushioned surface, pro nets, tournament lines, LED lighting.</p>
           </div>
-          <div class="flex items-center justify-between p-3 border rounded-xl">
-            <div>
-              <div class="font-medium">Box Cricket Bookings</div>
-              <div class="text-sm text-gray-600">All day</div>
-            </div>
-            <span class="text-xs border px-2 py-1 rounded">Peak 7 pm – 10 pm</span>
+        </article>
+        <article class="card">
+          <img src="assets/gallery/training.jpg" alt="Training">
+          <div class="content">
+            <h3>Dink and Drive Training Area</h3>
+            <p>Dedicated zone for drills, ball machines, and footwork lanes.</p>
           </div>
-          <div class="flex items-center justify-between p-3 border rounded-xl">
-            <div>
-              <div class="font-medium">5‑a‑side Open Play</div>
-              <div class="text-sm text-gray-600">7:30 pm – 9:00 pm</div>
-            </div>
-            <span class="text-xs border px-2 py-1 rounded">Team signup</span>
+        </article>
+        <article class="card">
+          <img src="assets/gallery/football.jpg" alt="Football Turf">
+          <div class="content">
+            <h3>5-a-side Football Turf</h3>
+            <p>Shock‑absorbing turf, side nets, match timer, scoreboard.</p>
           </div>
-          <a class="w-full px-4 py-2 bg-gray-200 rounded-2xl text-center block" href="/calendar.html">Full Calendar</a>
-        </div>
+        </article>
+        <article class="card">
+          <img src="assets/gallery/box-cricket.jpg" alt="Box Cricket">
+          <div class="content">
+            <h3>Box Cricket</h3>
+            <p>Enclosed pitch, safe boundaries, LED night sessions.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="stats">
+        <div class="stat"><div class="num" data-count="3">0</div><div class="label">Indoor pickleball courts</div></div>
+        <div class="stat"><div class="num" data-count="5">0</div><div class="label">A-side football</div></div>
+        <div class="stat"><div class="num" data-count="6">0</div><div class="label">Days open weekly</div></div>
+        <div class="stat"><div class="num" data-count="100">0</div><div class="label">Free parking spots</div></div>
       </div>
     </div>
   </section>
 
-  <!-- Facilities -->
-  <section id="facilities" class="max-w-7xl mx-auto px-4 py-16">
-    <h2 class="text-3xl font-bold mb-2">Facilities</h2>
-    <p class="text-gray-700 mb-8">Purpose built surfaces, pro lighting, and bookings that run on time.</p>
-    <div class="grid md:grid-cols-3 gap-6">
-      <div class="border rounded-2xl p-6">
-        <h3 class="font-semibold mb-2">3 Indoor Pickleball Courts</h3>
-        <p class="text-sm text-gray-700">Cushioned surface, 30 ft clearance, pro nets. Socials, coaching, and DUPR events. Paddle and ball hire available.</p>
-      </div>
-      <div class="border rounded-2xl p-6">
-        <h3 class="font-semibold mb-2">Box Cricket Arena</h3>
-        <p class="text-sm text-gray-700">Turf wicket, side nets, LED scoreboards. Practice, corporate nights, and weekend leagues. Bats and kits on site.</p>
-      </div>
-      <div class="border rounded-2xl p-6">
-        <h3 class="font-semibold mb-2">5‑a‑side Football</h3>
-        <p class="text-sm text-gray-700">Shock‑absorb turf, rebound boards. Pickup games and team leagues. Referees for league nights.</p>
-      </div>
-    </div>
-  </section>
+  <div class="parallax" style="background-image:url('assets/gallery/pickleball.jpg')"></div>
 
-  <!-- CTA -->
-  <section id="schedule" class="max-w-7xl mx-auto px-4 pb-4">
-    <div class="border-2 rounded-2xl p-8 grid md:grid-cols-2 gap-6 items-center">
-      <div>
-        <h3 class="text-2xl font-bold">Ready to play</h3>
-        <p class="text-gray-700 mt-2">Reserve a court, join socials, or lock in your league spot.</p>
-      </div>
-      <div class="flex gap-3 md:justify-end">
-        <a class="px-6 py-2 bg-gray-900 text-white rounded-2xl" href="https://booking.example" target="_blank" rel="noopener">Book Now</a>
-        <a class="px-6 py-2 bg-gray-200 text-gray-700 rounded-2xl" href="https://wa.me/910000000000" target="_blank" rel="noopener">WhatsApp Us</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Pricing -->
-  <section id="pricing" class="max-w-7xl mx-auto px-4 py-16">
-    <h2 class="text-3xl font-bold mb-2">Pricing</h2>
-    <p class="text-gray-700 mb-8">Transparent hourly rates and member perks.</p>
-    <div class="grid md:grid-cols-3 gap-6">
-      <div class="border rounded-2xl p-6">
-        <h3 class="font-semibold">Pickleball</h3>
-        <div class="text-3xl font-extrabold">₹800/hr</div>
-        <ul class="mt-4 space-y-2 text-sm text-gray-700 list-disc list-inside">
-          <li>Court hire</li>
-          <li>Paddle hire +₹100</li>
-          <li>Social night passes</li>
-        </ul>
-        <a class="mt-6 w-full bg-gray-200 px-4 py-2 rounded-2xl block text-center" href="https://booking.example" target="_blank" rel="noopener">Reserve</a>
-      </div>
-      <div class="border rounded-2xl p-6">
-        <h3 class="font-semibold">Box Cricket</h3>
-        <div class="text-3xl font-extrabold">₹1500/hr</div>
-        <ul class="mt-4 space-y-2 text-sm text-gray-700 list-disc list-inside">
-          <li>Arena hire</li>
-          <li>Scoreboard access</li>
-          <li>Weeknight leagues</li>
-        </ul>
-        <a class="mt-6 w-full bg-gray-200 px-4 py-2 rounded-2xl block text-center" href="https://booking.example" target="_blank" rel="noopener">Reserve</a>
-      </div>
-      <div class="border rounded-2xl p-6">
-        <h3 class="font-semibold">5‑a‑side</h3>
-        <div class="text-3xl font-extrabold">₹1200/hr</div>
-        <ul class="mt-4 space-y-2 text-sm text-gray-700 list-disc list-inside">
-          <li>Full turf</li>
-          <li>Bibs and balls</li>
-          <li>Referee for leagues</li>
-        </ul>
-        <a class="mt-6 w-full bg-gray-200 px-4 py-2 rounded-2xl block text-center" href="https://booking.example" target="_blank" rel="noopener">Reserve</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Testimonials -->
-  <section class="max-w-7xl mx-auto px-4 py-16">
-    <h2 class="text-3xl font-bold mb-2">Player feedback</h2>
-    <p class="text-gray-700 mb-8">Short queues, clean change rooms, and friendly staff.</p>
-    <div class="grid md:grid-cols-3 gap-6">
-      <div class="border rounded-2xl p-6">
-        <p class="text-gray-800">Courts play fast and lighting feels pro. Socials are well run.</p>
-        <div class="mt-4 text-sm text-gray-600">Anita</div>
-      </div>
-      <div class="border rounded-2xl p-6">
-        <p class="text-gray-800">Great turf for 5s and easy online booking.</p>
-        <div class="mt-4 text-sm text-gray-600">Rohit</div>
-      </div>
-      <div class="border rounded-2xl p-6">
-        <p class="text-gray-800">Box cricket leagues are a blast. Good vibe.</p>
-        <div class="mt-4 text-sm text-gray-600">Meera</div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Gallery -->
-  <section class="max-w-7xl mx-auto px-4 py-16">
-    <h2 class="text-3xl font-bold mb-2">Gallery</h2>
-    <p class="text-gray-700 mb-8">What the space looks like.</p>
-    <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
-      <img class="h-40 w-full object-cover rounded-2xl" src="https://images.unsplash.com/photo-1534158914592-062992fbe900?q=80&w=1200&auto=format&fit=crop" alt="Sportverse" />
-      <img class="h-40 w-full object-cover rounded-2xl" src="https://images.unsplash.com/photo-1546519638-68e109498ffc?q=80&w=1200&auto=format&fit=crop" alt="Sportverse" />
-      <img class="h-40 w-full object-cover rounded-2xl" src="https://images.unsplash.com/photo-1517649763962-0c623066013b?q=80&w=1200&auto=format&fit=crop" alt="Sportverse" />
-      <img class="h-40 w-full object-cover rounded-2xl" src="https://images.unsplash.com/photo-1517649763962-0c623066013b?q=80&w=1200&auto=format&fit=crop" alt="Sportverse" />
-    </div>
-  </section>
-
-  <hr />
-
-  <!-- Contact -->
-  <section id="contact" class="max-w-7xl mx-auto px-4 py-16">
-    <div class="grid md:grid-cols-3 gap-6">
-      <div class="border rounded-2xl p-6">
-        <h3 class="font-semibold">Visit</h3>
-        <p class="text-sm text-gray-700">123 Sportverse Ave, Your City<br/>Mon to Sun, 6 am to 11 pm</p>
-      </div>
-      <div class="border rounded-2xl p-6">
-        <h3 class="font-semibold">Contact</h3>
-        <p class="text-sm text-gray-700">+91 90000 00000<br/>hello@sportverse.com</p>
-      </div>
-      <div class="border rounded-2xl p-6">
-        <h3 class="font-semibold">Social</h3>
-        <div class="flex gap-3 mt-2">
-          <a href="#" class="px-3 py-2 border rounded-xl">Instagram</a>
-          <a href="#" class="px-3 py-2 border rounded-xl">Facebook</a>
-          <a href="#" class="px-3 py-2 border rounded-xl">YouTube</a>
+  <section class="section" id="programs">
+    <div class="container feature">
+      <div class="copy">
+        <h3>Programs and leagues</h3>
+        <p>Beginner clinics, junior coaching, corporate leagues, and weekend mixers. Certified coaches for pickleball fundamentals and advanced strategy.</p>
+        <div class="cta" id="booking">
+          <a class="btn" href="https://wa.me/919900296957" target="_blank">Book via WhatsApp</a>
+          <a class="btn outline" href="#">Download schedule</a>
         </div>
       </div>
+      <div class="image">
+        <img src="assets/gallery/training.jpg" alt="Training">
+      </div>
     </div>
   </section>
 
-  <!-- Footer -->
-  <footer class="border-t">
-    <div class="max-w-7xl mx-auto px-4 py-8 grid md:grid-cols-3 gap-6 items-center">
-      <div class="text-sm text-gray-600">© <span id="y"></span> Sportverse. All rights reserved.</div>
-      <div class="text-sm text-gray-600">Terms · Privacy · Refunds</div>
-      <div class="md:text-right">
-        <a class="px-4 py-2 bg-gray-200 text-gray-700 rounded-2xl" href="/membership.html">Become a Member</a>
+  <div class="parallax" style="background-image:url('assets/gallery/football.jpg')"></div>
+
+  <section class="section alt" id="gallery-wrap">
+    <div class="container">
+      <div class="heading">
+        <h2>Gallery</h2>
+        <p class="lead">Manage easily. Drop images into assets/gallery and update the list in assets/main.js.</p>
       </div>
+      <div id="gallery" class="gallery"></div>
+    </div>
+  </section>
+
+  <section class="section" id="pricing">
+    <div class="container">
+      <div class="heading">
+        <h2>Pricing</h2>
+        <p class="lead">Simple hourly rates. Packages for teams and regulars.</p>
+      </div>
+      <div class="pricing">
+        <div class="price-card">
+          <h3>Pickleball Court</h3>
+          <div class="price">₹600<span><small>/hr</small></span></div>
+          <ul class="clean">
+            <li>Max 4 players</li>
+            <li>Ball machine add‑on</li>
+            <li>Coaching available</li>
+          </ul>
+        </div>
+        <div class="price-card">
+          <h3>Football Turf</h3>
+          <div class="price">₹2,200<span><small>/hr</small></span></div>
+          <ul class="clean">
+            <li>Match timer and scoreboard</li>
+            <li>Bibs and cones</li>
+            <li>Referee on request</li>
+          </ul>
+        </div>
+        <div class="price-card">
+          <h3>Box Cricket</h3>
+          <div class="price">₹1,500<span><small>/hr</small></span></div>
+          <ul class="clean">
+            <li>Enclosed pitch</li>
+            <li>LED evening sessions</li>
+            <li>Umpire on request</li>
+          </ul>
+        </div>
+      </div>
+      <div class="cta-strip">
+        <strong>Group and membership packages available</strong>
+        <a href="#contact" class="btn">Enquire now</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="contact">
+    <div class="container">
+      <div class="heading">
+        <h2>Find us</h2>
+        <p class="lead">SPORTSVERSE<br>Inside Vistar Resorts & Hotels<br>132, Begur - Koppa Rd, Mylsandra Dinne, Bettadasanapura, Vaddarapalya,<br>Bengaluru, Karnataka 560083<br><br>Open 6 am to 11 pm.</p>
+      </div>
+      <div class="map">
+        <iframe title="Map" src="https://maps.app.goo.gl/BfPMVDPVqaTfPoaLA" width="100%" height="100%" style="border:0" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="corporate">
+    <div class="container feature">
+      <div class="copy">
+        <h3>Corporate Events & Team Outings</h3>
+        <p>Host your company matches, team-building, or offsites at SPORTSVERSE. Facilities include swimming pool, restaurant with food & drinks, and spa access. Custom packages for corporates.</p>
+        <div class="cta">
+          <a class="btn" href="https://wa.me/919900296957" target="_blank">Corporate Inquiry</a>
+          <a class="btn outline" href="#contact">Get details</a>
+        </div>
+      </div>
+      <div class="image">
+        <img src="assets/gallery/football.jpg" alt="Corporate events">
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      © <span id="year"></span> SPORTSVERSE. All rights reserved.<br><br><strong>Associates & Sponsors</strong><div style='margin-top:10px'>[Add sponsor logos here]</div>
     </div>
   </footer>
 
-  <script>
-    document.getElementById('y').textContent = new Date().getFullYear();
-  </script>
+  <div class="lightbox" id="lightbox">
+    <img src="" alt="Preview">
+    <button class="close" aria-label="Close">Close</button>
+    <button class="prev" aria-label="Prev">‹</button>
+    <button class="next" aria-label="Next">›</button>
+  </div>
 
+  <script>document.getElementById('year').textContent = new Date().getFullYear()</script>
+  <script src="assets/main.js"></script>
 </body>
 </html>
